@@ -5,6 +5,8 @@
 > in a private collaborative repository owned by the course organization. This
 > page describes the project and my part in it, based on the project's
 > documentation and Git history.
+>
+> **Live demo:** <https://greenhill-volunteer-hub.vercel.app> (sample data)
 
 ---
 
@@ -186,7 +188,8 @@ commits I authored in the project's Git history.
 | Phone layout | `![Phone layout](screenshots/mobile.png)` |
 
 - **Demo video:** _link to be added_
-- **Live demo:** _link to be added, if permitted_
+- **Live demo:** <https://greenhill-volunteer-hub.vercel.app>. It runs on
+  built-in sample data with no back end, so changes reset when you reload.
 
 ## Source code availability
 
